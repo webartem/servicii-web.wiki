@@ -20,4 +20,6 @@ L’agence Web Artem possède les compétences nécessaires pour améliorer la p
 
 •	[SEO](http://www.webartem.fr/fr/services/referencement-seo) - atteindre les meilleurs positions sur les moteurs de recherche les techniques de SEO White Hat.
 
+![services de creation site et referencement paris](http://www.webartem.fr/view/img/gallery/services.png)
+
 Rien est impossible pour Web Artem agency, pour chaque exigence de client il y a toujours une solution avantageuse du point de vue des coûts et des résultats.
